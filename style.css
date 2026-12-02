@@ -1,0 +1,43 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+    padding: 0 16px;
+    max-width: 1224px;
+}
+
+header {
+    height: 70px;
+    display: flex;
+    align-items: center; 
+    border-bottom: rgba(0, 0, 0, 0.089) 1px solid;
+}
+
+.header {
+    height: 100%;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+.callCenter {
+    color: #047857;
+    font-size: 16px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.header nav {
+    gap: 8px;
+    display: flex;
+}
+
+.header nav .link {
+    color: rgba(0, 0, 0, 0.548);
+    text-decoration: none;
+}
