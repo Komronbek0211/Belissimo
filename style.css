@@ -1,7 +1,8 @@
 * {
-    margin:0;
-    padding:0;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .container {
@@ -40,4 +41,60 @@ header {
 .header nav .link {
     color: rgba(0, 0, 0, 0.548);
     text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    margin-top: 16px;
+    justify-content: space-between;
+}
+
+.menu div {
+    gap: 12px;
+    display: flex;
+    height: 70px;
+}
+
+.menu-icon {
+    min-width: 50px;
+    min-height: 50px;
+    max-width: 50px;
+    max-height: 50px;
+    padding: 12.5px;
+    border-radius: 8px;
+    color: rgba(14, 66, 14, 0.918);
+    background-color: rgb(148, 148, 148);
+}
+
+.logo {
+    line-height: 0.8;
+    color: rgb(221, 10, 10);
+}
+
+.inner-menu div div {
+    display: flex;
+    margin-top: 6px;
+    line-height: 0.5;
+    flex-direction: column;
+}
+
+.inner-menu div div h3 {
+    margin-top: 4px;
+    color: #047857;
+}
+
+.inner-menu div p {
+    margin-top: 4px;
+}
+
+.fa-car-side  {
+    margin-top: 8px;
+}
+
+.menu div p {
+    font-size: 12px;
+}
+
+.coin-icon {
+    color: rgba(238, 208, 36, 0.973);
 }
