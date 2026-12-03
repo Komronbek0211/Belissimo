@@ -98,3 +98,17 @@ header {
 .coin-icon {
     color: rgba(238, 208, 36, 0.973);
 }
+
+.login {
+    border: none;
+    width: 100px;
+    height: 50px;
+    color: white;
+    border-radius: 24px;
+    background-color: #047857;
+}
+
+.menu-inner-div {
+    display: flex;
+    align-items: center;
+}
